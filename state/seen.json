@@ -37901,6 +37901,8 @@
  "hackerone|gocardless_bbp|payer-details-sandbox.gocardless.com",
  "hackerone|gocardless_bbp|www.gocardless.com",
  "hackerone|gocardless_bbp|xero-sandbox.gocardless.com",
+ "hackerone|gocd",
+ "hackerone|gocd|gocd (https://www.gocd.org/download)",
  "hackerone|godaddy-vdp",
  "hackerone|gogo_vdp",
  "hackerone|gogo_vdp|gogogenius.stage.gogoair.cloud",
