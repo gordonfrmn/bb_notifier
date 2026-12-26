@@ -1,5 +1,9 @@
 {
- "platform_issues": {},
+ "platform_issues": {
+  "hackerone": 1,
+  "intigriti": 1,
+  "yeswehack": 1
+ },
  "program_counts": {
   "bugcrowd": 296,
   "hackerone": 424,
