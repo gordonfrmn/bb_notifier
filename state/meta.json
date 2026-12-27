@@ -1,7 +1,5 @@
 {
- "platform_issues": {
-  "hackerone": 1
- },
+ "platform_issues": {},
  "program_counts": {
   "bugcrowd": 296,
   "hackerone": 423,
